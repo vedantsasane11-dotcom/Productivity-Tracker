@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #667eea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.8em;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 0.9em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 28px;
+    display: none;
+}
+
+.input-group input[type="number"] {
+    width: 70px;
+    padding: 6px;
+    border: 1px solid #667eea;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+.input-group span {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-calculate {
+    background: #667eea;
+    color: white;
+}
+
+.btn-calculate:hover {
+    background: #5568d3;
+}
+
+.btn-reset {
+    background: #ddd;
+    color: #333;
+}
+
+.btn-reset:hover {
+    background: #ccc;
+}
+
+#result {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #e8f0ff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#result.show {
+    display: block;
+}
+
+.emoji {
+    font-size: 3em;
+    margin: 10px 0;
+}
+
+.score-display {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #667eea;
+    margin: 10px 0;
+}
+
+.message {
+    font-size: 1em;
+    color: #333;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.level {
+    display: inline-block;
+    background: white;
+    color: #667eea;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+    font-size: 0.9em;
+}
+
+.tasks {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ccc;
+    font-size: 0.85em;
+    color: #555;
+}
